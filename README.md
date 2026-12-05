@@ -2,7 +2,8 @@
 
 REST API for **StyleDecor**, a smart home & ceremony decoration booking system. It handles users and roles, decoration services, bookings, decorator assignment, the on-site project workflow, Stripe payments and admin analytics.
 
-**Live API:** `https://your-server.vercel.app` _(replace after deployment)_
+Live site: https://style-decor-client-kappa.vercel.app
+Live API: https://style-decor-server-wine.vercel.app
 
 ## Purpose
 Local decoration businesses lose customers to walk-in queues and manual scheduling. This API powers online booking, decorator availability, on-site project tracking and payments for StyleDecor.
